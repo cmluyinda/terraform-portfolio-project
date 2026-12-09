@@ -31,3 +31,10 @@ yarn-error.log*
 
 # Environment variables and secrets
 .env*
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
